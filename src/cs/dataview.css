@@ -1,0 +1,178 @@
+.jdv-block {
+	margin: 0.6em 0;
+}
+
+.jdv-loading,
+.jdv-empty,
+.jdv-info {
+	font-style: italic;
+	opacity: 0.7;
+	padding: 0.4em 0.6em;
+}
+
+.jdv-error {
+	border: 1px solid rgba(200, 60, 60, 0.5);
+	background: rgba(200, 60, 60, 0.08);
+	color: inherit;
+	padding: 0.4em 0.6em;
+	border-radius: 3px;
+	font-size: 0.92em;
+	white-space: pre-wrap;
+}
+
+.jdv-table {
+	border-collapse: collapse;
+	margin: 0.3em 0 0.15em 0;
+	font-size: 0.95em;
+	max-width: 100%;
+}
+
+.jdv-table th,
+.jdv-table td {
+	border: 1px solid rgba(128, 128, 128, 0.35);
+	padding: 0.3em 0.6em;
+	text-align: left;
+	vertical-align: top;
+}
+
+.jdv-table th {
+	font-weight: 600;
+	background: rgba(128, 128, 128, 0.10);
+}
+
+.jdv-table tr:hover td {
+	background: rgba(128, 128, 128, 0.08);
+}
+
+.jdv-link {
+	text-decoration: none;
+}
+
+.jdv-missing {
+	opacity: 0.45;
+}
+
+.jdv-count {
+	opacity: 0.55;
+	font-size: 0.8em;
+	margin-top: 0.15em;
+}
+
+/* --- Инлайн-запросы --- */
+
+.jdv-inline-result {
+	font-weight: 600;
+}
+
+/* --- Вики-ссылки [[заметка]] --- */
+
+.jdv-wikilink {
+	text-decoration: underline dotted;
+	cursor: pointer;
+}
+
+/* --- DataviewJS --- */
+
+.jdv-dv {
+	margin: 0.2em 0;
+}
+
+/* --- Задачи --- */
+
+.jdv-task-list {
+	margin: 0.2em 0;
+}
+
+.jdv-task {
+	display: flex;
+	align-items: baseline;
+	gap: 0.45em;
+	padding: 0.15em 0;
+}
+
+.jdv-task-checkbox {
+	flex: 0 0 auto;
+	accent-color: currentColor;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.jdv-task-text {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.jdv-task-completed .jdv-task-text {
+	text-decoration: line-through;
+	opacity: 0.55;
+}
+
+.jdv-task-due {
+	opacity: 0.7;
+	font-size: 0.85em;
+	white-space: nowrap;
+}
+
+.jdv-task-note {
+	opacity: 0.6;
+	font-size: 0.85em;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 12em;
+}
+
+/* --- GROUP BY --- */
+
+.jdv-group {
+	margin: 0.4em 0;
+}
+
+.jdv-group-key {
+	font-weight: 600;
+	margin: 0.35em 0 0.1em 0;
+}
+
+/* --- CALENDAR --- */
+
+.jdv-cal-title {
+	font-weight: 600;
+	margin-bottom: 0.2em;
+}
+
+.jdv-cal {
+	border-collapse: collapse;
+	font-size: 0.85em;
+}
+
+.jdv-cal th {
+	border: 1px solid rgba(128, 128, 128, 0.35);
+	padding: 0.15em 0.5em;
+	font-weight: 600;
+	background: rgba(128, 128, 128, 0.10);
+}
+
+.jdv-cal-day {
+	border: 1px solid rgba(128, 128, 128, 0.35);
+	padding: 0.15em;
+	vertical-align: top;
+	min-width: 5.5em;
+	height: 3.2em;
+}
+
+.jdv-cal-out {
+	opacity: 0.35;
+}
+
+.jdv-cal-num {
+	opacity: 0.6;
+	font-size: 0.85em;
+}
+
+.jdv-cal-item {
+	display: block;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 9em;
+}
